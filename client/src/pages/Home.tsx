@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { BarChart, Bar, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer, PieChart, Pie, Cell } from "recharts";
-import { ArrowRight, Brain, Zap, TrendingUp, Download } from "lucide-react";
+import { ArrowRight, Brain, Zap, TrendingUp } from "lucide-react";
 
 export default function Home() {
   // Sample data for visualizations
@@ -51,7 +51,6 @@ export default function Home() {
             <a href="#overview" className="text-slate-600 hover:text-slate-900 transition">Overview</a>
             <a href="#analysis" className="text-slate-600 hover:text-slate-900 transition">Analysis</a>
             <a href="#insights" className="text-slate-600 hover:text-slate-900 transition">Insights</a>
-            <a href="#download" className="text-slate-600 hover:text-slate-900 transition">Download</a>
           </nav>
         </div>
       </header>
@@ -268,22 +267,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Download Section */}
-      <section id="download" className="py-20 bg-slate-50">
-        <div className="container max-w-7xl mx-auto px-4 text-center">
-          <h2 className="text-4xl font-bold text-slate-900 mb-6">Get the Full Project</h2>
-          <p className="text-lg text-slate-600 mb-8 max-w-2xl mx-auto">
-            Download the complete ShadowFox LM Analysis project including the Jupyter Notebook, visualizations, and detailed research documentation.
-          </p>
-          <Button size="lg" className="bg-purple-600 hover:bg-purple-700 text-white">
-            <Download className="mr-2 w-4 h-4" />
-            Download ZIP (ShadowFox_LM_Project.zip)
-          </Button>
-          <p className="text-sm text-slate-500 mt-4">
-            Contains: Jupyter Notebook • Analysis Visualizations • Research Notes • CSV Data
-          </p>
-        </div>
-      </section>
+
 
       {/* Footer */}
       <footer className="bg-slate-900 text-slate-300 py-12">
